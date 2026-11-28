@@ -1,0 +1,19 @@
+# KiCad local settings
+*.kicad_prl
+*.lck
+*-backups/
+
+# Editor history
+.history/
+
+# KiCad automatic recovery backups
+_restore_backup_*/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
