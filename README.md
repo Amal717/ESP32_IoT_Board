@@ -1,4 +1,5 @@
 ## Project Summary: ESP32 IoT PCB with ESP32-C3-02 and TP405 Li-ion Charger 
+![ESP32 IoT PCB](Images/ESP32_Project.png)
 
 This project involves the design and development of a custom PCB for an IoT application powered by the ESP32-C3-02 SoC. The board includes integrated power management features using the TP4056 Li-ion battery charger IC, enabling efficient and safe charging of a single-cell Li-ion battery.
 ### Key Features
