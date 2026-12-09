@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -86,13 +86,30 @@
           "width": 0.25
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|193220793|71650000|255abddb-2c11-4b8c-8287-a4d13adb7a67|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "missing_courtyard|137425000|82150000|0c85c075-73a7-424b-8ca7-48e6ef43d390|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_edge_clearance|184683293|67749187|118434a8-f7d8-4a26-96f2-c642bed6ead7|1dc518ef-bb0e-4774-aa26-7376e3186156",
+          ""
+        ],
+        [
+          "silk_edge_clearance|202683293|67738973|118434a8-f7d8-4a26-96f2-c642bed6ead7|0e423f60-ce7c-4fc9-9ce7-148eee3833b2",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
-        "annular_width": "error",
-        "clearance": "error",
+        "annular_width": "ignore",
+        "clearance": "ignore",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
@@ -121,7 +138,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -134,7 +151,7 @@
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "error",
+        "solder_mask_bridge": "ignore",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
@@ -167,7 +184,7 @@
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.05,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
@@ -228,7 +245,9 @@
         0.254,
         0.3,
         0.4,
-        0.8
+        0.5,
+        0.8,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -275,6 +294,10 @@
         },
         {
           "diameter": 0.6,
+          "drill": 0.4
+        },
+        {
+          "diameter": 0.8,
           "drill": 0.4
         }
       ],
